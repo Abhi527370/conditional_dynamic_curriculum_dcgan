@@ -1,0 +1,54 @@
+cat > .gitignore << 'EOF'
+# =========================
+# Python / Jupyter
+# =========================
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+env/
+.venv/
+venv_cond_dyn_curr_dcgan/
+venv_conditional_dynamic_dcgan/
+venv_class_curr_dcgan/
+
+# =========================
+# Dataset
+# =========================
+data/
+DATA_ROOT/
+
+# =========================
+# Model weights / checkpoints
+# =========================
+*.pt
+*.pth
+*.ckpt
+**/checkpoints/
+
+# =========================
+# Large generated tensor/cache files
+# =========================
+dynamic_conditional_dcgan_outputs/difficulty_scores/
+dynamic_conditional_dcgan_outputs/bin_history/*.pt
+dynamic_conditional_dcgan_outputs/checkpoints/
+
+# =========================
+# Optional heavy folders
+# Keep plots, metrics, mosaics by default
+# =========================
+# dynamic_conditional_dcgan_outputs/mosaics_random/
+# dynamic_conditional_dcgan_outputs/mosaics_classwise/
+
+# =========================
+# OS / editor files
+# =========================
+.DS_Store
+.vscode/
+.idea/
+EOF
